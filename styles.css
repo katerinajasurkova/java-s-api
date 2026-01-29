@@ -1,0 +1,54 @@
+/* Základ stránky */
+body {
+    font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+    background: linear-gradient(135deg, #fff6e5, #e6f7ff);
+    text-align: center;
+    padding: 40px;
+}
+
+/* Nadpis */
+h1 {
+    font-size: 2.5rem;
+    color: #ff7a00;
+    margin-bottom: 30px;
+}
+
+/* Tlačítka */
+button {
+    background-color: #ffb703;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin: 10px;
+    box-shadow: 0 6px 0 #e09f00;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+/* Efekt při kliknutí */
+button:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #e09f00;
+}
+
+/* Efekt při najetí */
+button:hover {
+    background-color: #ffc933;
+}
+
+/* Obrázek zvířete */
+img {
+    margin-top: 30px;
+    max-width: 90%;
+    border-radius: 20px;
+    border: 6px solid #ffd166;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    background-color: #fff;
+}
+
+/* Malý „emoji efekt“ */
+button::after {
+    content: " 🐾";
+}

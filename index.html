@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Psi a kočky z API</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Psi 🐶 a kočky 😺 z API</h1>
+
+<button onclick="nactiPsa()">Načíst psa</button>
+<button onclick="nactiKocku()">Načíst kočku</button>
+
+<br><br>
+
+<img id="obrazek" src="" alt="Zde se zobrazí zvíře" width="400">
+
+<script>
+function nactiPsa() {
+    fetch("https://dog.ceo/api/breeds/image/random")
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById("obrazek").src = data.message;
+        })
+        .catch(() => alert("Chyba při načítání psa"));
+}
+
+function nactiKocku() {
+    fetch("https://api.thecatapi.com/v1/images/search")
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById("obrazek").src = data[0].url;
+        })
+        .catch(() => alert("Chyba při načítání kočky"));
+}
+</script>
+
+</body>
+</html>
